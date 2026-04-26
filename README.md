@@ -1,2 +1,2 @@
-# Automation-and-Robotics-Final-Project
+# Automation-and-Robotics-Project
 shared pibullet sim and general code
